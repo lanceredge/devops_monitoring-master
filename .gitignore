@@ -1,0 +1,30 @@
+# Carpetas de Terraform
+**/.terraform/*
+
+# Archivos de estado
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*
+
+# Archivos de configuración sensibles
+*.tfvars
+*.tfvars.json
+
+# Overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lock file
+.terraform.lock.hcl
+
+# Archivos de IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
